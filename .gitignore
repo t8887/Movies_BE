@@ -4,7 +4,9 @@ node_modules/
 # Logs
 logs
 *.log
-npm-debug.log*
+npm-debug.log*eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519
+
 yarn-debug.log*
 yarn-error.log*
 
